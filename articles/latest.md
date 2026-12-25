@@ -1,4 +1,4 @@
-# AI 工程化文章推荐（2026-12-24 15:30）
+# AI 工程化文章推荐（2026-12-25 15:44）
 
 1. [Show HN: ChainForge, a visual tool for prompt engineering and LLM evaluation](https://chainforge.ai/docs/)
    ↳ Hacker News · 177分  (相关度 13)
@@ -19,16 +19,16 @@
    ↳ DEV.to · 28赞·12分钟  (相关度 7)
    If you have built anything with LLMs lately, you have run into three terms that always travel...
 
-6. [One personal memory for ChatGPT, Claude, Gemini and Cursor: designing a personal-data MCP server](https://dev.to/gohluke/one-personal-memory-for-chatgpt-claude-gemini-and-cursor-designing-a-personal-data-mcp-server-331b)
-   ↳ DEV.to · 0赞·7分钟  (相关度 6)
-   How Dayze shares one correctable personal memory across AI assistants over MCP: OAuth scopes, per-app revocation, idempo
+6. [AI 函数优化实战：提升输出质量，降低 89% 的推理成本 ｜ 技术实践](https://www.infoq.cn/article/0bj5ZM8xwoCCOw2jbHEM?utm_source=rss&utm_medium=article)
+   ↳ InfoQ 中文  (相关度 6)
+   点击查看原文>
 
-7. [企业AI应用场景案例｜别让好内容输在慢一步：AI 如何重构短视频全生产链路](https://www.infoq.cn/article/Xk4PV0Y0QxYike4ZIEB8?utm_source=rss&utm_medium=article)
+7. [产品经理的“千里眼”：AI 如何把找产品方向变成系统能力？｜企业AI应用场景案例](https://www.infoq.cn/article/PmFtzLILdKooX0x5FYUf?utm_source=rss&utm_medium=article)
    ↳ InfoQ 中文  (相关度 6)
    点击查看原文>
 
 8. [AI Agent Guardrails: The Café's New Barista Did Exactly What It Was Told](https://dev.to/thethirdcup/ai-agent-guardrails-the-cafes-new-barista-did-exactly-what-it-was-told-430)
-   ↳ DEV.to · 156赞·7分钟  (相关度 5)
+   ↳ DEV.to · 158赞·7分钟  (相关度 5)
    By 6 AM, Pip had finished every job on the list. No queue. No pending orders. No complaints.  No...
 
 9. [Primary Speaker Isolation (Voice Focus) Models for Developers, Tested Hands-On](https://dev.to/lovestaco/primary-speaker-isolation-voice-focus-models-for-developers-tested-hands-on-18m1)
@@ -40,27 +40,27 @@
    A 4 GB GTX 1650 Ti runs Gemma 4 E2B as accurately as an 8 GB RTX 3050, and on both cards E2B finds about one hidden code
 
 11. [One llama.cpp Commit Makes Gemma 4 E2B Read Prompts 2.59x Faster on an Intel Iris Xe](https://dev.to/gde/one-llamacpp-commit-makes-gemma-4-e2b-read-prompts-259x-faster-on-an-intel-iris-xe-15g7)
-   ↳ DEV.to · 20赞·9分钟  (相关度 5)
+   ↳ DEV.to · 22赞·9分钟  (相关度 5)
    Gemma 4 E2B on the Iris Xe GPU inside a Core i5-1340P laptop, on an October and a December build of llama.cpp. Prompt re
 
 12. [Thinking on Constrained Deployments: Gemma E4B on 4GB 1650](https://dev.to/gde/thinking-on-constrained-deployments-gemma-e4b-on-4gb-1650-2cc6)
    ↳ DEV.to · 24赞·11分钟  (相关度 5)
    Gemma 4 E4B fits a 4 GB laptop card and answers like an 8 GB desktop card in 15 of 16 settings, at 1.59 times the time. 
 
-13. [Perplexity Rebuilt Its Agent Harness Like a CPU. Here's the Architecture.](https://dev.to/amananandrai/perplexity-rebuilt-its-agent-harness-like-a-cpu-heres-the-architecture-3h8d)
+13. [Your AI Gift Agent Trusts the Product Page. That's the Vulnerability.](https://dev.to/johnnylemonny/your-ai-gift-agent-trusts-the-product-page-thats-the-vulnerability-5f0o)
+   ↳ DEV.to · 42赞·4分钟  (相关度 5)
+   A hidden div, a 24-line test, and the trust boundary I forgot to build between product data and my agent's instructions.
+
+14. [Perplexity Rebuilt Its Agent Harness Like a CPU. Here's the Architecture.](https://dev.to/amananandrai/perplexity-rebuilt-its-agent-harness-like-a-cpu-heres-the-architecture-3h8d)
    ↳ DEV.to · 28赞·8分钟  (相关度 5)
    This is my explainer of Perplexity's research post The emerging computer architecture of intelligence...
-
-14. [Your AI Gift Agent Trusts the Product Page. That's the Vulnerability.](https://dev.to/johnnylemonny/your-ai-gift-agent-trusts-the-product-page-thats-the-vulnerability-5f0o)
-   ↳ DEV.to · 37赞·4分钟  (相关度 5)
-   A hidden div, a 24-line test, and the trust boundary I forgot to build between product data and my agent's instructions.
 
 15. [Should you split your agent's brain from its hands?](https://dev.to/googlecloud/should-you-split-your-agents-brain-from-its-hands-293d)
    ↳ DEV.to · 20赞·13分钟  (相关度 5)
    Treat each agent as its own suspendable machine, or run its brain as a web service driving remote sandboxes. A guide to 
 
 16. [Gemini Decision 2 vs Gemini Decision 1: Same Price, Sharper Answers](https://dev.to/gde/gemini-decision-2-vs-gemini-decision-1-same-price-sharper-answers-124j)
-   ↳ DEV.to · 32赞·9分钟  (相关度 4)
+   ↳ DEV.to · 33赞·9分钟  (相关度 4)
    Gemini Decision 2 replaces Decision 1 on the Gemini Decisions API at the same price. Six benchmark runs per model on 48 
 
 17. [I'm an AI engineer in Egypt. Here's what I've actually built.](https://dev.to/ahmed_talaat/im-an-ai-engineer-in-egypt-heres-what-ive-actually-built-5cf)
@@ -75,44 +75,44 @@
    ↳ DEV.to · 59赞·5分钟  (相关度 4)
    "Hey, how long will it take you to audit twenty open source repositories against the PR history on...
 
-20. [How to Fix Flutter Layout Errors with Codex, MCP, and Agent Skills](https://dev.to/techwithsam/how-to-fix-flutter-layout-errors-with-codex-mcp-and-agent-skills-23do)
-   ↳ DEV.to · 6赞·7分钟  (相关度 4)
-   You’re testing a transfer screen. You send ₦25,000 to Sam. Everything looks good.  Then you replace...
-
-21. [How to Write Like an AI (So You Can Finally Sound Robust and Seamless)](https://dev.to/eidcoder28/how-to-write-like-an-ai-so-you-can-finally-sound-robust-and-seamless-4bf2)
-   ↳ DEV.to · 5赞·3分钟  (相关度 4)
-   Hey, what's up?? Today, I noticed something quite strange. Most English tutorials teach you how to...
-
-22. [Skydive Is OpenAI’s Boldest Bet Yet. How It Works, What It Costs, Where It Breaks.](https://dev.to/kislay/skydive-is-openais-boldest-bet-yet-how-it-works-what-it-costs-where-it-breaks-4b97)
-   ↳ DEV.to · 6赞·10分钟  (相关度 4)
-   What Skydive is Skydive is a computer-use agent built into the ChatGPT desktop app for Mac. You tell...
-
-23. [平台建好了，员工却不会用？企业 AI 落地如何发挥长效价值？](https://www.infoq.cn/article/cockclhIW8waaRCxvdVk?utm_source=rss&utm_medium=article)
+20. [一个销冠 Agent 项目，看清 FDE 怎么干活](https://www.infoq.cn/article/1tObez0eIqwVvO0rCCQq?utm_source=rss&utm_medium=article)
    ↳ InfoQ 中文  (相关度 4)
    点击查看原文>
 
-24. [AI人才培养实效，听企业说｜一月孵化50+落地级AI应用，某头部互联网公司的AI人才培养答卷藏在一场内部创新大赛里](https://www.infoq.cn/article/IZ65ce9PmI7pFefRUebh?utm_source=rss&utm_medium=article)
+21. [2026 FDE 应用现状与人才培养实践：AI 不缺 Demo，缺把 Demo 送进生产的人](https://www.infoq.cn/article/qZhIygPwtDjKYIWiKkV8?utm_source=rss&utm_medium=article)
    ↳ InfoQ 中文  (相关度 4)
    点击查看原文>
 
-25. [「智能体时代，AI 人才粮仓怎么建？」极客时间赵钰莹2026培训年会DTDS专场分享精华](https://www.infoq.cn/article/Vl5qzju3IdoC4xpRuKpG?utm_source=rss&utm_medium=article)
+22. [如何让几百个 Agent 同时跑得顺？英特尔与龙蜥在操作系统层找答案](https://www.infoq.cn/article/TQ8zJYBA3p4IQveQ3ZWE?utm_source=rss&utm_medium=article)
    ↳ InfoQ 中文  (相关度 4)
    点击查看原文>
 
-26. [智能体时代企业如何培养“超级员工”？极客时间解码AI人才培养的底层逻辑](https://www.infoq.cn/article/VKOJjW5JKtmx4RptZkeV?utm_source=rss&utm_medium=article)
+23. [别再让团队“小打小闹”用 AI 了——管理者的 AI 进阶实践指南](https://www.infoq.cn/article/eoMAXiYjdWvQ1Af5WlcN?utm_source=rss&utm_medium=article)
    ↳ InfoQ 中文  (相关度 4)
    点击查看原文>
 
-27. [Ask HN: Good Sites for/with AI Enthusiasts?](https://news.ycombinator.com/item?id=41579134)
+24. [Ask HN: Good Sites for/with AI Enthusiasts?](https://news.ycombinator.com/item?id=41579134)
    ↳ Hacker News · 126分  (相关度 3)
 
-28. [Show HN: Superblocks AI – AI coding assistant for internal apps](https://www.superblocks.com/blog/introducing-superblocks-ai)
+25. [Show HN: Superblocks AI – AI coding assistant for internal apps](https://www.superblocks.com/blog/introducing-superblocks-ai)
    ↳ Hacker News · 114分  (相关度 3)
 
-29. [Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)](https://dev.to/maame-codes/be-honest-how-much-of-your-code-did-ai-write-in-2026-i-asked-a-room-full-of-developers-first-58n1)
-   ↳ DEV.to · 191赞·3分钟  (相关度 3)
+26. [Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)](https://dev.to/maame-codes/be-honest-how-much-of-your-code-did-ai-write-in-2026-i-asked-a-room-full-of-developers-first-58n1)
+   ↳ DEV.to · 192赞·3分钟  (相关度 3)
    Last week I went to a tech meetup in London. You know the type. Free pizza, lanyards, a talk you half...
 
-30. [What to do when users create multiple accounts to abuse your AI](https://dev.to/hiper2d/what-to-do-when-users-create-multiple-accounts-to-abuse-your-ai-3mb2)
+27. [What to do when users create multiple accounts to abuse your AI](https://dev.to/hiper2d/what-to-do-when-users-create-multiple-accounts-to-abuse-your-ai-3mb2)
    ↳ DEV.to · 114赞·10分钟  (相关度 3)
    Someone made six Google accounts to keep playing my AI game for free. Catching them took me deep into what your browser 
+
+28. [More Tests, Less Confidence: Unit Testing in the AI Age](https://dev.to/gramli/more-tests-less-confidence-unit-testing-in-the-ai-age-40gp)
+   ↳ DEV.to · 152赞·8分钟  (相关度 3)
+   Recently, I've seen a few posts about unit testing in the AI age, and I've also spoken with several...
+
+29. [Can you prove why your AI declined a customer?](https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00)
+   ↳ DEV.to · 145赞·4分钟  (相关度 3)
+   If your product uses AI to make a decision about a person, write down why it made that decision at...
+
+30. [I Just Wanted a Browser Translator That Felt Right ☕](https://dev.to/thethirdcup/i-just-wanted-a-browser-translator-that-felt-right-4dki)
+   ↳ DEV.to · 106赞·8分钟  (相关度 3)
+   An AI did most of the coding. I brought the ideas, tried each version, and kept asking for one more...
