@@ -1,4 +1,4 @@
-# AI 工程化文章推荐（2026-12-31 16:01）
+# AI 工程化文章推荐（2027-01-01 16:32）
 
 1. [Show HN: ChainForge, a visual tool for prompt engineering and LLM evaluation](https://chainforge.ai/docs/)
    ↳ Hacker News · 177分  (相关度 13)
@@ -27,11 +27,11 @@
    ↳ DEV.to · 33赞·9分钟  (相关度 4)
    Gemini Decision 2 replaces Decision 1 on the Gemini Decisions API at the same price. Six benchmark runs per model on 48 
 
-8. [Storybook 11 正式发布：新增智能体能力、CSF 4 Factory API 与无界面 CLI](https://www.infoq.cn/article/Sa38hhtJwuwAYudziL4m?utm_source=rss&utm_medium=article)
+8. [Strands Evals 的治理框架优化在提高智能体成功率的同时减少了 token 使用量](https://www.infoq.cn/article/XUJczZGryHpMICzoBc2d?utm_source=rss&utm_medium=article)
    ↳ InfoQ 中文  (相关度 4)
    点击查看原文>
 
-9. [Copilot Fusion 优化智能体编码任务的每一轮交互以降低成本](https://www.infoq.cn/article/8xlyYhoZUpMfGU5ZyjFh?utm_source=rss&utm_medium=article)
+9. [Storybook 11 正式发布：新增智能体能力、CSF 4 Factory API 与无界面 CLI](https://www.infoq.cn/article/Sa38hhtJwuwAYudziL4m?utm_source=rss&utm_medium=article)
    ↳ InfoQ 中文  (相关度 4)
    点击查看原文>
 
@@ -65,53 +65,53 @@
    ↳ DEV.to · 93赞·2分钟  (相关度 2)
    Back in June, @jenlooper announced a new nonprofit called Her AI Studio. I left a comment saying I'd...
 
-18. [I built a tool that reads Arabic freelance contracts, and the hard part was not the model](https://dev.to/ahmed_talaat/i-built-a-tool-that-reads-arabic-freelance-contracts-and-the-hard-part-was-not-the-model-34of)
+18. [Trying to Get Hired While AI Writes the Code?](https://dev.to/codenewbie/trying-to-get-hired-while-ai-writes-the-code-2ad7)
+   ↳ DEV.to · 53赞·4分钟  (相关度 2)
+   Hi friends! 👋  If you're trying to land your first developer job right now, or you're wondering if...
+
+19. [I built a tool that reads Arabic freelance contracts, and the hard part was not the model](https://dev.to/ahmed_talaat/i-built-a-tool-that-reads-arabic-freelance-contracts-and-the-hard-part-was-not-the-model-34of)
    ↳ DEV.to · 4赞·5分钟  (相关度 2)
    I don't have paid clients yet. I'm an AI engineer in Egypt, early in my career, and most work I see...
 
-19. [黑客已经用上Agent，企业还跑着20年前的代码？腾讯云专家谈AI时代的攻防失衡](https://www.infoq.cn/article/Mp45OWoI4KeVqE0EyLcg?utm_source=rss&utm_medium=article)
+20. [My agent retrained itself on its own mistakes. Its gate rejected the new model.](https://dev.to/mzee04/my-agent-retrained-itself-on-its-own-mistakes-its-gate-rejected-the-new-model-2hco)
+   ↳ DEV.to · 16赞·2分钟  (相关度 2)
+   I built an agent that retrains itself on its own mistakes. Then I gave it a rule: a new model only...
+
+21. [微软给 10 亿人推了个用 Claude 一周 vibe 出来的 Win11 内置应用](https://www.infoq.cn/article/woy6ADjyrJWsIpXw2T9X?utm_source=rss&utm_medium=article)
    ↳ InfoQ 中文  (相关度 2)
    点击查看原文>
 
-20. [groundcover 推出面向值班工程师和 AI 代理的 Investigations 功能](https://www.infoq.cn/article/z6R4GrPh5TCJPF5XNMdF?utm_source=rss&utm_medium=article)
+22. [Coding Agent 跨界杀疯了：OpenAI 华人研究员用一行代码攻克灵巧手转笔难题](https://www.infoq.cn/article/5MHtytkAWgEo4byTUXF3?utm_source=rss&utm_medium=article)
    ↳ InfoQ 中文  (相关度 2)
    点击查看原文>
 
-21. [转转 AI 业务大表迁入 OceanBase 的三步调优实战：从 1200GB 到 200GB](https://www.infoq.cn/article/xJvXl5Vf6PQTLOi2PrOz?utm_source=rss&utm_medium=article)
+23. [InfoQ 2026 年 Java 趋势报告：Java 没有过时，稳定的 API 反而让 AI 更容易写好代码](https://www.infoq.cn/article/pXItMvWoKB6dZ8u3jQeR?utm_source=rss&utm_medium=article)
    ↳ InfoQ 中文  (相关度 2)
    点击查看原文>
 
-22. [Make It Quick！AICon 跨界共创现场 ｜ 业务和技术坐一桌，能造出什么样的 Agent？](https://www.infoq.cn/video/ePgXP8SfREihVF6X6kB2?utm_source=rss&utm_medium=article)
+24. [让 Agent 住进操作系统，龙蜥想清楚了两件事](https://www.infoq.cn/article/CycgVyolmKc8Di5oaswI?utm_source=rss&utm_medium=article)
    ↳ InfoQ 中文  (相关度 2)
    点击查看原文>
 
-23. [周鸿祎：未来网络攻击数量或增十倍以上，支付行业须从“人看告警”转向智能体自主作战](https://www.infoq.cn/article/N3zC0SC8Y2pIEOyZytka?utm_source=rss&utm_medium=article)
+25. [黑客已经用上Agent，企业还跑着20年前的代码？腾讯云专家谈AI时代的攻防失衡](https://www.infoq.cn/article/Mp45OWoI4KeVqE0EyLcg?utm_source=rss&utm_medium=article)
    ↳ InfoQ 中文  (相关度 2)
    点击查看原文>
 
-24. [Anthropic 工程负责人警告：大模型每升级一次，就有一批创业公司消失](https://www.infoq.cn/article/NuCCUO7UDhaJf3vQlovS?utm_source=rss&utm_medium=article)
+26. [groundcover 推出面向值班工程师和 AI 代理的 Investigations 功能](https://www.infoq.cn/article/z6R4GrPh5TCJPF5XNMdF?utm_source=rss&utm_medium=article)
    ↳ InfoQ 中文  (相关度 2)
    点击查看原文>
 
-25. [AI 时代，我们该如何守住人类的主体性](https://www.infoq.cn/article/LJ8pa7o89F4YcSil6Yh8?utm_source=rss&utm_medium=article)
+27. [转转 AI 业务大表迁入 OceanBase 的三步调优实战：从 1200GB 到 200GB](https://www.infoq.cn/article/xJvXl5Vf6PQTLOi2PrOz?utm_source=rss&utm_medium=article)
    ↳ InfoQ 中文  (相关度 2)
    点击查看原文>
 
-26. [昔日废弃数据，明日AI资产：2027年，企业如何重新规划数据与人才？](https://www.infoq.cn/article/jJ44jytQByUMHKpVbPk9?utm_source=rss&utm_medium=article)
-   ↳ InfoQ 中文  (相关度 2)
-   点击查看原文>
-
-27. [Can LLMs earn $1M from real freelance coding work?](https://newsletter.getdx.com/p/benchmarking-ai-software-engineering-capabilities)
+28. [Can LLMs earn $1M from real freelance coding work?](https://newsletter.getdx.com/p/benchmarking-ai-software-engineering-capabilities)
    ↳ Hacker News · 25分  (相关度 1)
-
-28. [Trying to Get Hired While AI Writes the Code?](https://dev.to/codenewbie/trying-to-get-hired-while-ai-writes-the-code-2ad7)
-   ↳ DEV.to · 46赞·4分钟  (相关度 1)
-   Hi friends! 👋  If you're trying to land your first developer job right now, or you're wondering if...
 
 29. [I Built a Neuroplastic AI from Scratch in Pure Python (No PyTorch). Here’s How It Learns on the Fly.](https://dev.to/necoz/i-built-a-neuroplastic-ai-from-scratch-in-pure-python-no-pytorch-heres-how-it-learns-on-the-fly-5h26)
    ↳ DEV.to · 34赞·3分钟  (相关度 1)
    God morning. 👑  Most AI models are static. You train them on a massive server, freeze the weights,...
 
 30. [LLM as a Judge: I Made the Wrong Answer Longer, and Right Verdicts Fell From 144 to 116 of 160](https://dev.to/vladimir_beskorovainyi/llm-as-a-judge-i-made-the-wrong-answer-longer-and-right-verdicts-fell-from-144-to-116-of-160-2nig)
-   ↳ DEV.to · 37赞·9分钟  (相关度 1)
+   ↳ DEV.to · 38赞·9分钟  (相关度 1)
    LLM as a judge, tested on 40 questions with known answers. How length and labels fool the judge, and what a reference an
